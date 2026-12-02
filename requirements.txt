@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+scikit-optimize
+tensorflow
+torch
+transformers
+ultralytics
+opencv-python
