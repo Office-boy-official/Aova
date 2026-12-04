@@ -424,3 +424,4 @@ Aova/
 - **Practical 09 Order:** Always run the training script (`titanic_pipeline_train.py` / `practical_09_ml_pipeline.py`) before the prediction script (`titanic_pipeline_predict.py` / `practical_09_predict.py`) so `pipe.pkl` is generated first.
 - **Interactive Windows:** Practical 05 opens an OpenCV window (`cv2.waitKey(0)`) and Practical 08 opens a Matplotlib chart (`plt.show()`). Press any key or close the window to exit cleanly.
 - **Windows Path Tip:** Keep the repository in a short path (e.g., `C:\Users\<User>\Aova`) to avoid Windows' 260-character path limit when installing `tensorflow` into `.venv`.
+practical 5 (yolo):-- py -3.13 -c "from ultralytics import YOLO; YOLO('yolov8n.pt')"
